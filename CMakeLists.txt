@@ -117,6 +117,7 @@ ecm_target_qml_sources(org_kde_desktop
         org.kde.desktop/ComboBox.qml
         org.kde.desktop/Container.qml
         org.kde.desktop/Control.qml
+        org.kde.desktop/DayOfWeekRow.qml
         org.kde.desktop/DelayButton.qml
         org.kde.desktop/Dial.qml
         org.kde.desktop/Dialog.qml
@@ -133,6 +134,7 @@ ecm_target_qml_sources(org_kde_desktop
         org.kde.desktop/MenuBarItem.qml
         org.kde.desktop/MenuItem.qml
         org.kde.desktop/MenuSeparator.qml
+        org.kde.desktop/MonthGrid.qml
         org.kde.desktop/Page.qml
         org.kde.desktop/PageIndicator.qml
         org.kde.desktop/Pane.qml
@@ -161,6 +163,7 @@ ecm_target_qml_sources(org_kde_desktop
         org.kde.desktop/ToolTip.qml
         org.kde.desktop/TreeViewDelegate.qml
         org.kde.desktop/VerticalHeaderView.qml
+        org.kde.desktop/WeekNumberColumn.qml
 )
 
 if (Qt6QuickControls2_VERSION VERSION_GREATER_EQUAL "6.10.0")
