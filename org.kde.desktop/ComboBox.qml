@@ -37,6 +37,7 @@ T.ComboBox {
     delegate: MenuItem {
         required property var model
         required property int index
+        width: ListView.view ? ListView.view.width : implicitWidth
         text: model[controlRoot.textRole]
         highlighted: controlRoot.highlightedIndex === index
     }
@@ -139,19 +140,32 @@ T.ComboBox {
     }
 
     popup: Menu {
+        id: popupMenu
+
         // ComboBox handles keyboard navigation itself
         focus: false
         y: controlRoot.height
-        implicitWidth: {
-            let max = 0;
-            for (let i = 0; i < count; i++) {
-                max = Math.max(max, itemAt(i).implicitWidth);
-            }
-            return max + leftPadding + rightPadding;
+        height: Math.min(implicitHeight, controlRoot.Window.height - topMargin - bottomMargin)
+
+        Binding {
+            target: popupMenu.contentItem
+            property: "model"
+            value: popupMenu.visible ? controlRoot.delegateModel : null
         }
-        Repeater {
-            id: repeater
-            model: controlRoot.delegateModel
+
+        Binding {
+            target: popupMenu.contentItem
+            property: "currentIndex"
+            value: controlRoot.highlightedIndex
+        }
+
+        Connections {
+            target: controlRoot
+            function onHighlightedIndexChanged(): void {
+                if (popupMenu.visible) {
+                    popupMenu.contentItem.positionViewAtIndex(controlRoot.highlightedIndex, ListView.Contain);
+                }
+            }
         }
     }
 }
