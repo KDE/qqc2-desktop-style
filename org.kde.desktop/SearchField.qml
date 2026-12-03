@@ -42,6 +42,13 @@ T.SearchField {
 
     hoverEnabled: !Kirigami.Settings.tabletMode
 
+    Shortcut {
+        id: focusShortcut
+        enabled: controlRoot.visible && controlRoot.enabled
+        onActivated: controlRoot.forceActiveFocus(Qt.ShortcutFocusReason)
+        sequences: [StandardKey.Find]
+    }
+
     delegate: ItemDelegate {
         required property var model
         required property int index
@@ -98,6 +105,8 @@ T.SearchField {
     contentItem: T.TextField {
         id: textField
         padding: 0
+
+        EnterKey.type: Qt.EnterKeySearch
 
         text: controlRoot.text
         placeholderText: qsTr("Search…")
