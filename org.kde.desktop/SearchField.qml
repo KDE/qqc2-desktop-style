@@ -100,6 +100,19 @@ T.SearchField {
         padding: 0
 
         text: controlRoot.text
+        placeholderText: qsTr("Search…")
+        placeholderTextColor: Kirigami.Theme.disabledTextColor
+
+        Text {
+            anchors.fill: parent
+            text: textField.placeholderText
+            color: textField.placeholderTextColor
+            font: textField.font
+            horizontalAlignment: textField.effectiveHorizontalAlignment
+            verticalAlignment: textField.verticalAlignment
+            elide: Text.ElideRight
+            visible: textField.length === 0 && textField.preeditText.length === 0
+        }
 
         // Work around Qt bug where NativeRendering breaks for non-integer scale factors
         // https://bugreports.qt.io/browse/QTBUG-67007
