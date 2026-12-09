@@ -85,7 +85,12 @@ msgctxt "TextFieldContextMenu|"
 msgid "Select All"
 msgstr "Tümünü Seç"
 
-#: org.kde.desktop/SearchField.qml:80
+#: org.kde.desktop/SearchField.qml:87
 msgctxt "SearchField|"
 msgid "Clear search"
 msgstr "Aramayı temizle"
+
+#: org.kde.desktop/SearchField.qml:112
+msgctxt "SearchField|"
+msgid "Search…"
+msgstr ""

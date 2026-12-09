@@ -85,7 +85,12 @@ msgctxt "TextFieldContextMenu|"
 msgid "Select All"
 msgstr "모두 선택"
 
-#: org.kde.desktop/SearchField.qml:80
+#: org.kde.desktop/SearchField.qml:87
 msgctxt "SearchField|"
 msgid "Clear search"
 msgstr "검색 지우기"
+
+#: org.kde.desktop/SearchField.qml:112
+msgctxt "SearchField|"
+msgid "Search…"
+msgstr ""
