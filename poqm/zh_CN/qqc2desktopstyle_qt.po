@@ -96,4 +96,4 @@ msgstr "清除搜索内容"
 #: org.kde.desktop/SearchField.qml:112
 msgctxt "SearchField|"
 msgid "Search…"
-msgstr ""
+msgstr "搜索…"

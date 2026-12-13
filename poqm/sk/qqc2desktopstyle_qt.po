@@ -96,4 +96,4 @@ msgstr "Vymazať hľadanie"
 #: org.kde.desktop/SearchField.qml:112
 msgctxt "SearchField|"
 msgid "Search…"
-msgstr ""
+msgstr "Hľadať..."
