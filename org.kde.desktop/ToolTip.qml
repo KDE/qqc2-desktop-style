@@ -78,6 +78,7 @@ T.ToolTip {
             readonly property double maxTextLength: Kirigami.Units.gridUnit * 14
 
             // Use Kirigami's mnemonic sanitization
+            Kirigami.MnemonicData.enabled: false
             Kirigami.MnemonicData.label: control.text
             Kirigami.MnemonicData.controlType: Kirigami.MnemonicData.SecondaryControl
             text: Kirigami.MnemonicData.plainTextLabel
