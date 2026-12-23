@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-01-29 20:50+0100\n"
+"PO-Revision-Date: 2026-12-12 00:47+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Qt-Contexts: true\n"
 
 #: org.kde.desktop/private/MobileTextActionsToolBarImpl.qml:59
@@ -93,4 +93,4 @@ msgstr "Cancella la ricerca"
 #: org.kde.desktop/SearchField.qml:112
 msgctxt "SearchField|"
 msgid "Search…"
-msgstr ""
+msgstr "Cerca…"
