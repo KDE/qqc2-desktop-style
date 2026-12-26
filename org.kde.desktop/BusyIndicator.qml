@@ -9,6 +9,7 @@
 import QtQuick
 import QtQuick.Templates as T
 import org.kde.kirigami as Kirigami
+import org.kde.qqc2desktopstyle.private as StylePrivate
 
 T.BusyIndicator {
     id: control
@@ -29,12 +30,12 @@ T.BusyIndicator {
         /* Binding on `visible` implicitly takes care of `control.visible`,
          * `control.running` and `opacity > 0` at once.
          * Also, don't animate at all if the user has disabled animations,
-         * and don't animate when window is hidden (which somehow does not
-         * affect items' visibility).
+         * and don't animate when the window is hidden or minimized (which does not affect
+         * items' visibility), as the animation would keep waking up the application.
          */
         readonly property bool animationShouldBeRunning:
             visible
-            && Window.visibility !== Window.Hidden
+            && StylePrivate.WindowExposure.exposed
             && Kirigami.Units.longDuration > 1
 
         /* implicitWidth and implicitHeight won't work unless they come
