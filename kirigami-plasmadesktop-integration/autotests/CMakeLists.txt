@@ -24,5 +24,6 @@ endif()
 ecm_add_test(
     TextFieldContextMenuTest.cpp
     LINK_LIBRARIES Qt::Test Qt::Qml Qt::QuickControls2
+    Qt::Widgets # needed so that QTEST_MAIN creates a QApplication
 )
 set_tests_properties(TextFieldContextMenuTest PROPERTIES ENVIRONMENT "CMAKE_BINARY_DIR=${CMAKE_BINARY_DIR};CMAKE_SHARED_LIBRARY_SUFFIX=${CMAKE_SHARED_LIBRARY_SUFFIX}")
